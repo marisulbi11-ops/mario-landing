@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marisulbi11-ops.github.io/mario-landing/sitemap.xml
