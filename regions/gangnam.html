@@ -102,6 +102,14 @@ td a{word-break:break-all}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery figcaption{font-size:12.5px;color:var(--muted);padding:6px 8px;line-height:1.4}
 .case .src{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.case .steps-title{margin:20px 0 0;font-size:17px;color:var(--navy);line-height:1.4}
+.case .steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:step;display:grid;gap:8px}
+.case .steps li{counter-increment:step;position:relative;background:#f6f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 46px;font-size:15.5px;line-height:1.65}
+.case .steps li::before{content:counter(step);position:absolute;left:12px;top:11px;width:24px;height:24px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:13px;line-height:24px;text-align:center}
+.case .steps li strong{display:block;color:var(--navy);font-size:15.5px}
+.case .check-list{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.7}
+.case .check-list li{margin:3px 0}
+.case .check-list strong{color:var(--navy)}
 .case-list-title{margin:30px 0 0;font-size:19px;color:var(--navy)}
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
@@ -265,6 +273,11 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       <p>공식 블로그에 공개된 실제 시공 기록입니다. 고객 상호·간판·얼굴 등이 식별되는 정보는 게재하지 않았습니다.</p>
     </div>
     <article class="case">
+      <div class="gallery" aria-label="서울 강남구 오피스텔 노후 배관 교체 시공 사진">
+        <figure><img src="../assets/cases/gangnam-officetel-old-cast-iron-pipe.jpg" alt="강남구 오피스텔 천장 속 부식된 노후 주철배관" loading="lazy" width="800" height="600"><figcaption>노후 주철배관</figcaption></figure>
+        <figure><img src="../assets/cases/gangnam-officetel-pvc-replacement-hanger.jpg" alt="강남구 오피스텔 노후 주철관 철거 후 행거로 고정한 새 PVC 배관" loading="lazy" width="800" height="600"><figcaption>PVC 교체·행거 고정</figcaption></figure>
+        <figure><img src="../assets/cases/gangnam-officetel-pvc-to-cast-iron-coupling.jpg" alt="강남구 오피스텔 PVC 배관과 기존 주철관을 전용 부속으로 연결한 이음부" loading="lazy" width="800" height="600"><figcaption>주철–PVC 전용 부속 연결</figcaption></figure>
+      </div>
       <div class="case-body">
         <div class="case-meta"><span class="tag">서울 강남구</span><span class="tag">오피스텔</span><span class="tag">주철관→PVC 교체</span></div>
         <h3>강남구 오피스텔 노후 주철관 철거·PVC 교체 공사</h3>
@@ -273,6 +286,14 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
           <dt>공사 범위</dt><dd>천장 속 부식 주철관 절단·철거 → PVC 교체 → 구배 확인 → 촘촘한 행거 → 주철–PVC 전용 이음 부속 → 배수 테스트</dd>
           <dt>공개일</dt><dd>2026-07-10 (블로그)</dd>
         </dl>
+        <h4 class="steps-title">시공 과정</h4>
+        <ol class="steps">
+          <li><strong>원인 확인</strong>반복되는 막힘·역류의 원인이 노후 주철배관 내부 부식임을 확인했습니다. 부식으로 거칠어진 관 내부에 찌꺼기가 달라붙어 배수 효율이 떨어진 상태였습니다.</li>
+          <li><strong>주철관 절단·철거</strong>천장 속 좁은 공간에서 부식된 주철관을 절단해 철거하고 새 배관 자리를 확보했습니다.</li>
+          <li><strong>PVC 배관 설치·구배 조정</strong>물이 고이지 않고 시원하게 내려가도록 구배를 정밀하게 계산해 PVC 배관을 설치했습니다.</li>
+          <li><strong>행거·이음매 시공</strong>처짐을 막기 위해 행거를 촘촘하게 설치하고, 주철관과 PVC가 만나는 이음매는 전용 부속으로 밀봉했습니다.</li>
+          <li><strong>배수 테스트</strong>교체 후 배수 테스트로 역류나 누수가 없는지 확인했습니다. 주로 막히는 세대부터 시공하고 추후 협의해 전체 교체를 진행하기로 했습니다.</li>
+        </ol>
         <p class="src">원문: <a href="https://blog.naver.com/chaco21/224341455877" target="_blank" rel="noopener">강남구 오피스텔 노후 주철관 철거·PVC 교체 공사 블로그 원문</a></p>
       </div>
     </article>
@@ -481,7 +502,8 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       "sameAs": [
         "https://blog.naver.com/chaco21",
         "https://www.instagram.com/mariosaniplumbing",
-        "https://m.place.naver.com/place/1166531210/home"
+        "https://m.place.naver.com/place/1166531210/home",
+        "https://soomgo.com/profile/users/18261698"
       ]
     },
     {

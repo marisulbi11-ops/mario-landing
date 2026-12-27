@@ -102,6 +102,14 @@ td a{word-break:break-all}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery figcaption{font-size:12.5px;color:var(--muted);padding:6px 8px;line-height:1.4}
 .case .src{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.case .steps-title{margin:20px 0 0;font-size:17px;color:var(--navy);line-height:1.4}
+.case .steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:step;display:grid;gap:8px}
+.case .steps li{counter-increment:step;position:relative;background:#f6f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 46px;font-size:15.5px;line-height:1.65}
+.case .steps li::before{content:counter(step);position:absolute;left:12px;top:11px;width:24px;height:24px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:13px;line-height:24px;text-align:center}
+.case .steps li strong{display:block;color:var(--navy);font-size:15.5px}
+.case .check-list{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.7}
+.case .check-list li{margin:3px 0}
+.case .check-list strong{color:var(--navy)}
 .case-list-title{margin:30px 0 0;font-size:19px;color:var(--navy)}
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
@@ -265,6 +273,13 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       <p>공식 블로그에 공개된 실제 시공 기록입니다. 고객 상호·간판·얼굴 등이 식별되는 정보는 게재하지 않았습니다.</p>
     </div>
     <article class="case">
+      <div class="gallery" aria-label="서울 중구 신당동 구옥 욕실 시공 사진">
+        <figure><img src="../assets/cases/junggu-sindang-bathroom-demolition.jpg" alt="중구 신당동 1957년 구옥 욕실 철거 후 기존 변기 배수구와 바닥 상태" loading="lazy" width="800" height="600"><figcaption>철거 후 기존 배수구</figcaption></figure>
+        <figure><img src="../assets/cases/junggu-sindang-bathroom-pb-pvc-pipes.jpg" alt="신당동 구옥 욕실 변기·세면대·샤워 자리에 신설한 PB 급수·PVC 배수 배관" loading="lazy" width="800" height="600"><figcaption>PB 급수·PVC 배수 배관</figcaption></figure>
+        <figure><img src="../assets/cases/junggu-sindang-bathroom-mineral-waterproof.jpg" alt="신당동 구옥 욕실 배수구 쪽 물매와 함께 시공한 무기질방수" loading="lazy" width="800" height="600"><figcaption>무기질방수</figcaption></figure>
+        <figure><img src="../assets/cases/junggu-sindang-bathroom-coating-waterproof.jpg" alt="신당동 구옥 욕실 바닥 전체와 벽 아랫부분까지 도포한 도막방수" loading="lazy" width="800" height="600"><figcaption>도막방수</figcaption></figure>
+        <figure><img src="../assets/cases/junggu-sindang-bathroom-coating-waterproof-2.jpg" alt="신당동 구옥 욕실 도막방수 완료 — 벽면까지 올린 방수층" loading="lazy" width="800" height="600"><figcaption>도막방수 완료</figcaption></figure>
+      </div>
       <div class="case-body">
         <div class="case-meta"><span class="tag">서울 중구</span><span class="tag">신당동 구옥</span><span class="tag">욕실 배관·방수</span></div>
         <h3>중구 신당동 1957년 구옥 욕실 배관 교체·방수 공사</h3>
@@ -273,6 +288,20 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
           <dt>공사 범위</dt><dd>욕실 바닥 철거 → 변기·외부 세면대·샤워 구조 변경 → PB 배관·PVC 배수 배관 → 50mm 단열 → 물매 → 무기질방수+도막방수 2중 방수</dd>
           <dt>공개일</dt><dd>2026-11-20 (블로그)</dd>
         </dl>
+        <h4 class="steps-title">시공 과정</h4>
+        <ol class="steps">
+          <li><strong>철거·기존 바닥 확인</strong>기존 바닥을 걷어내니 콘크리트 아래 흙이 드러났습니다. 변기·세면대·샤워 자리를 새로 잡았습니다.</li>
+          <li><strong>PB 급수·PVC 배수 배관 신설</strong>하얀 PVC 배수관과 회색 PB 급수·급탕관을 새 위치에 맞춰 신설했습니다.</li>
+          <li><strong>배수 기울기·수전 연결구 고정</strong>배수관에 물이 알아서 흐르도록 기울기를 주고, 벽에는 수전 연결구를 브래킷에 고정해 높이와 간격을 맞췄습니다. 욕실 전체 50mm 단열 두께에 맞춰 수도관을 고정하고, 외부 세면대(탑볼) 자리로 급배수 배관을 뺐습니다.</li>
+          <li><strong>무기질방수</strong>배수구 쪽으로 물매를 잡으며 무기질방수를 시공했습니다.</li>
+          <li><strong>도막방수</strong>미장이 마른 뒤 바닥 전체와 벽 아랫부분까지 도막 방수제를 발랐습니다. 바닥과 벽이 만나는 모서리, 배관이 바닥을 뚫고 올라오는 자리까지 빈틈없이 덮었습니다.</li>
+        </ol>
+        <h4 class="steps-title">구옥 욕실 공사 전 꼭 확인할 3가지</h4>
+        <ul class="check-list">
+          <li><strong>기존 배관 재질</strong> 오래된 집에는 녹슨 철관이 남아 있는 경우가 많아, 일부만 바꿀지 전체를 바꿀지 여기서 결정됩니다.</li>
+          <li><strong>배수 위치와 바닥 높이</strong> 변기나 배수구 위치를 옮기면 기울기를 확보하려고 바닥 높이를 조정해야 할 수 있습니다.</li>
+          <li><strong>방수 범위와 확인</strong> 바닥만이 아니라 벽 아랫부분, 샤워 구역 벽까지 챙겨야 하며, 방수 후 물을 받아 두고 새는지 보는 담수 테스트로 확인하는 방법도 있습니다.</li>
+        </ul>
         <p class="src">원문: <a href="https://blog.naver.com/chaco21/224484647829" target="_blank" rel="noopener">신당동 구옥 욕실 배관·방수 공사 블로그 원문</a></p>
       </div>
     </article>
@@ -481,7 +510,8 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       "sameAs": [
         "https://blog.naver.com/chaco21",
         "https://www.instagram.com/mariosaniplumbing",
-        "https://m.place.naver.com/place/1166531210/home"
+        "https://m.place.naver.com/place/1166531210/home",
+        "https://soomgo.com/profile/users/18261698"
       ]
     },
     {

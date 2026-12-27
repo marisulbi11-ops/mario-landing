@@ -102,6 +102,14 @@ td a{word-break:break-all}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery figcaption{font-size:12.5px;color:var(--muted);padding:6px 8px;line-height:1.4}
 .case .src{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.case .steps-title{margin:20px 0 0;font-size:17px;color:var(--navy);line-height:1.4}
+.case .steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:step;display:grid;gap:8px}
+.case .steps li{counter-increment:step;position:relative;background:#f6f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 46px;font-size:15.5px;line-height:1.65}
+.case .steps li::before{content:counter(step);position:absolute;left:12px;top:11px;width:24px;height:24px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:13px;line-height:24px;text-align:center}
+.case .steps li strong{display:block;color:var(--navy);font-size:15.5px}
+.case .check-list{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.7}
+.case .check-list li{margin:3px 0}
+.case .check-list strong{color:var(--navy)}
 .case-list-title{margin:30px 0 0;font-size:19px;color:var(--navy)}
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
@@ -265,8 +273,12 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       <p>공식 블로그에 공개된 실제 시공 기록입니다. 고객 상호·간판·얼굴 등이 식별되는 정보는 게재하지 않았습니다.</p>
     </div>
     <article class="case">
-      <div class="gallery two" aria-label="김포·인천 검단 시공 사진">
+      <div class="gallery" aria-label="김포·인천 검단 시공 사진">
+        <figure><img src="../assets/cases/geomdan-tangjeonsil-pipes-trench.jpg" alt="인천 검단 한의원 탕전실 PB 급수·PVC 배수 배관과 바닥 트렌치, 블록 방수턱" loading="lazy" width="800" height="600"><figcaption>급배수 배관·트렌치·방수턱</figcaption></figure>
         <figure><img src="../mario-ai-page-assets/case2_02_trench_line.jpg" alt="검단 한의원 탕전실 트렌치와 배수라인" loading="lazy" width="800" height="600"><figcaption>트렌치·배수라인</figcaption></figure>
+        <figure><img src="../assets/cases/geomdan-tangjeonsil-mineral-waterproof.jpg" alt="검단 한의원 탕전실 1차 무기질방수 양생" loading="lazy" width="800" height="600"><figcaption>무기질방수</figcaption></figure>
+        <figure><img src="../assets/cases/geomdan-tangjeonsil-coating-waterproof.jpg" alt="검단 한의원 탕전실 2차 도막방수 — 방수턱 안쪽 벽면까지 시공" loading="lazy" width="800" height="600"><figcaption>도막방수</figcaption></figure>
+        <figure><img src="../assets/cases/geomdan-tangjeonsil-coating-waterproof-trench.jpg" alt="검단 한의원 탕전실 도막방수 완료 — 트렌치와 급배수 배관" loading="lazy" width="800" height="600"><figcaption>도막방수 완료</figcaption></figure>
         <figure><img src="../mario-ai-page-assets/case2_03_tile.jpg" alt="검단 한의원 탕전실 타일 마감 완료" loading="lazy" width="800" height="600"><figcaption>타일 마감</figcaption></figure>
       </div>
       <div class="case-body">
@@ -277,6 +289,20 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
           <dt>공사 범위</dt><dd>탕약기 3대 각각에 급수 밸브·배수구 개별 설치(PB 급수관·보온재·PVC 배수관) → 벽을 따라 급배수 배관 설치 → 바닥 물청소용 트렌치 설치 및 기계 쪽 배수 라인 연결 → 블록 방수턱 → 무기질방수 1차 + 도막방수 2차(방수턱 안쪽 벽면까지) → 타일 마감</dd>
           <dt>공개일</dt><dd>2026-12-16 (블로그)</dd>
         </dl>
+        <h4 class="steps-title">시공 과정</h4>
+        <ol class="steps">
+          <li><strong>기계마다 따로 급배수 라인</strong>탕약기 3대 각각에 급수 밸브와 배수구를 한 세트씩 설치했습니다. 회색 PB 급수관에는 보온재를 감고, 흰색 PVC 배수관은 물이 알아서 흐르도록 기울기를 맞췄습니다.</li>
+          <li><strong>벽을 따라 배관 정리·트렌치 설치</strong>공간을 살릴 수 있도록 벽을 따라 급배수 배관을 올리고, 바닥 가운데 트렌치를 두어 기계 쪽 배수 라인과 하나로 이어지게 연결했습니다.</li>
+          <li><strong>방수턱과 무기질방수</strong>물 쓰는 공간 가장자리에 블록으로 방수턱을 쌓고 1차 무기질방수를 시공해 충분히 양생했습니다.</li>
+          <li><strong>도막방수 2차 마감</strong>양생 후 도막방수재를 발라 방수턱 안쪽 벽면까지 올렸습니다. 바닥과 벽이 만나는 모서리, 배관이 바닥을 뚫고 올라오는 자리까지 덮었습니다.</li>
+          <li><strong>타일 마감</strong>창가 허리벽 아래 급배수와 바닥 가운데 트렌치를 기준으로 타일을 마감했습니다.</li>
+        </ol>
+        <h4 class="steps-title">탕전실·습식 공간 공사 전 체크 3가지</h4>
+        <ul class="check-list">
+          <li><strong>물 쓰는 기계 수와 위치</strong> 탕약기·싱크대·세면대 위치가 정해져야 급배수를 따로 뺄 수 있고, 기계 사양서의 급수·배수 위치를 미리 받아 두면 좋습니다.</li>
+          <li><strong>바닥 청소 방식</strong> 물청소할 공간이라면 트렌치와 바닥 기울기를 처음부터 계획해야 합니다.</li>
+          <li><strong>방수 범위</strong> 바닥만이 아니라 벽 아랫부분과 방수턱 안쪽까지 방수가 올라가야 합니다.</li>
+        </ul>
         <p class="src">원문: <a href="https://blog.naver.com/chaco21/224518742317" target="_blank" rel="noopener">검단 한의원 탕전실 공사｜탕약기 3대 개별 배수, 트렌치부터 2중 방수까지</a></p>
       </div>
     </article>
@@ -495,7 +521,8 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       "sameAs": [
         "https://blog.naver.com/chaco21",
         "https://www.instagram.com/mariosaniplumbing",
-        "https://m.place.naver.com/place/1166531210/home"
+        "https://m.place.naver.com/place/1166531210/home",
+        "https://soomgo.com/profile/users/18261698"
       ],
       "image": "https://marisulbi11-ops.github.io/mario-landing/mario-ai-page-assets/case2_02_trench_line.jpg"
     },

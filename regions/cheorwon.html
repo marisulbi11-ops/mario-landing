@@ -102,6 +102,14 @@ td a{word-break:break-all}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery figcaption{font-size:12.5px;color:var(--muted);padding:6px 8px;line-height:1.4}
 .case .src{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.case .steps-title{margin:20px 0 0;font-size:17px;color:var(--navy);line-height:1.4}
+.case .steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:step;display:grid;gap:8px}
+.case .steps li{counter-increment:step;position:relative;background:#f6f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 46px;font-size:15.5px;line-height:1.65}
+.case .steps li::before{content:counter(step);position:absolute;left:12px;top:11px;width:24px;height:24px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:13px;line-height:24px;text-align:center}
+.case .steps li strong{display:block;color:var(--navy);font-size:15.5px}
+.case .check-list{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.7}
+.case .check-list li{margin:3px 0}
+.case .check-list strong{color:var(--navy)}
 .case-list-title{margin:30px 0 0;font-size:19px;color:var(--navy)}
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
@@ -265,6 +273,13 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       <p>공식 블로그에 공개된 실제 시공 기록입니다. 고객 상호·간판·얼굴 등이 식별되는 정보는 게재하지 않았습니다.</p>
     </div>
     <article class="case">
+      <div class="gallery" aria-label="강원 철원 상가주택 용도변경 배관 시공 사진">
+        <figure><img src="../assets/cases/cheorwon-sangga-jutaek-main-drain-pb-pipes.jpg" alt="철원 상가주택 기존 화장실 메인 오수·하수관에 새 배수관과 PB 급수관을 연결한 모습" loading="lazy" width="800" height="600"><figcaption>기존 오수관 연결</figcaption></figure>
+        <figure><img src="../assets/cases/cheorwon-sangga-jutaek-floor-pipe-trench.jpg" alt="철원 상가주택 용도변경 바닥 커팅·굴착 후 구배를 맞춰 깐 오수·하수 배관" loading="lazy" width="800" height="600"><figcaption>바닥 커팅·굴착 후 배관</figcaption></figure>
+        <figure><img src="../assets/cases/cheorwon-sangga-jutaek-floor-pipe-run.jpg" alt="철원 상가주택 바닥 단열재와 방통 두께를 고려해 최종 마감 높이에 맞춘 배관 레벨" loading="lazy" width="800" height="600"><figcaption>단열·방통 고려 배관 레벨</figcaption></figure>
+        <figure><img src="../assets/cases/cheorwon-sangga-jutaek-bathroom-pipes.jpg" alt="철원 상가주택 화장실 2개소와 세탁실로 이어지는 오수·하수 배관" loading="lazy" width="800" height="600"><figcaption>구배 측정·배관 고정</figcaption></figure>
+        <figure><img src="../assets/cases/cheorwon-sangga-jutaek-drainage-pipes-wide.jpg" alt="철원 상가주택 용도변경 전체 상하수도 배관 신설 현장" loading="lazy" width="800" height="600"><figcaption>화장실 2개소·전체 배관 신설</figcaption></figure>
+      </div>
       <div class="case-body">
         <div class="case-meta"><span class="tag">강원 철원</span><span class="tag">상가주택</span><span class="tag">용도변경 상하수도</span></div>
         <h3>철원 상가주택 용도변경 전체 상하수도 신설 공사</h3>
@@ -273,6 +288,14 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
           <dt>공사 범위</dt><dd>화장실 2개소·세탁실·발코니 메인 오·하수관 신설 → 벽면 타공 연장 → 콘크리트 커팅·굴착 → 100mm 오수·하수관 구배</dd>
           <dt>공개일</dt><dd>2026-09-28 (블로그)</dd>
         </dl>
+        <h4 class="steps-title">시공 과정</h4>
+        <ol class="steps">
+          <li><strong>기존 화장실 메인관 연결</strong>기존 상가 화장실 메인 오수·하수관을 기점으로 새 화장실·세탁실까지 배관을 연장하고, 벽면 하단을 타공해 새 배관 길을 열었습니다.</li>
+          <li><strong>바닥 커팅·굴착</strong>도면을 바탕으로 먹줄로 배관 라인을 표시하고 콘크리트 커팅기로 절개한 뒤, 배관 규격에 맞는 폭·깊이로 굴착해 구조 손상을 최소화했습니다.</li>
+          <li><strong>배관 구배 확보</strong>기존 화장실에서 새 화장실·세탁실까지 긴 구간 물이 정체되지 않도록 수평대로 미세한 기울기를 반복 측정하며 배관을 고정했습니다.</li>
+          <li><strong>단열·방통 고려 배관 레벨</strong>바닥 단열재와 방통(바닥 난방·미장) 두께를 고려해 최종 마감 높이에 맞춰 배관 레벨을 세팅했습니다.</li>
+          <li><strong>화장실 2개소 배관 신설</strong>안방·거실 화장실 위치에 100mm 오수관과 하수관을 분리해 안착시키고, 변기 배관은 벽면 마감선을 고려해 300mm 이격 거리를 확보했습니다.</li>
+        </ol>
         <p class="src">원문: <a href="https://blog.naver.com/chaco21/224425070912" target="_blank" rel="noopener">철원 상가주택 용도변경 전체 상하수도 신설 공사 블로그 원문</a></p>
       </div>
     </article>
@@ -483,7 +506,8 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       "sameAs": [
         "https://blog.naver.com/chaco21",
         "https://www.instagram.com/mariosaniplumbing",
-        "https://m.place.naver.com/place/1166531210/home"
+        "https://m.place.naver.com/place/1166531210/home",
+        "https://soomgo.com/profile/users/18261698"
       ]
     },
     {

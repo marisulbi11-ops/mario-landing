@@ -102,6 +102,14 @@ td a{word-break:break-all}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery figcaption{font-size:12.5px;color:var(--muted);padding:6px 8px;line-height:1.4}
 .case .src{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.case .steps-title{margin:20px 0 0;font-size:17px;color:var(--navy);line-height:1.4}
+.case .steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:step;display:grid;gap:8px}
+.case .steps li{counter-increment:step;position:relative;background:#f6f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 46px;font-size:15.5px;line-height:1.65}
+.case .steps li::before{content:counter(step);position:absolute;left:12px;top:11px;width:24px;height:24px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:13px;line-height:24px;text-align:center}
+.case .steps li strong{display:block;color:var(--navy);font-size:15.5px}
+.case .check-list{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.7}
+.case .check-list li{margin:3px 0}
+.case .check-list strong{color:var(--navy)}
 .case-list-title{margin:30px 0 0;font-size:19px;color:var(--navy)}
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
@@ -265,9 +273,11 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       <p>공식 블로그에 공개된 실제 시공 기록입니다. 고객 상호·간판·얼굴 등이 식별되는 정보는 게재하지 않았습니다.</p>
     </div>
     <article class="case">
-      <div class="gallery" aria-label="구로구 시공 사진">
+      <div class="gallery" aria-label="구로구 칼국수집 습식주방 시공 사진">
+        <figure><img src="../assets/cases/guro-kalguksu-sikdang-pipe-layout.jpg" alt="구로구 칼국수집 10평 습식주방 바닥 배관과 트렌치 라인 전체" loading="lazy" width="800" height="600"><figcaption>배관·트렌치 라인</figcaption></figure>
         <figure><img src="../mario-ai-page-assets/case1_02_greasetrap_pipes.jpg" alt="구로구 칼국수집 습식주방 그리스트랩과 배관 연결" loading="lazy" width="800" height="600"><figcaption>그리스트랩·배관 연결</figcaption></figure>
         <figure><img src="../mario-ai-page-assets/case1_03_waterproof.jpg" alt="구로구 칼국수집 습식주방 도막방수" loading="lazy" width="800" height="600"><figcaption>도막방수</figcaption></figure>
+        <figure><img src="../assets/cases/guro-kalguksu-sikdang-tile-floor.jpg" alt="구로구 칼국수집 습식주방 타일 마감 완료 — 바닥 트렌치" loading="lazy" width="800" height="600"><figcaption>트렌치 주변 타일 마감</figcaption></figure>
         <figure><img src="../mario-ai-page-assets/case1_04_tile.jpg" alt="구로구 칼국수집 습식주방 타일 마감 완료" loading="lazy" width="800" height="600"><figcaption>타일 마감</figcaption></figure>
       </div>
       <div class="case-body">
@@ -278,6 +288,15 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
           <dt>공사 범위</dt><dd>메인 수도·하수배관 연장 → 싱크대·식기세척기 위치에 맞춘 상하수도 배관 설치 → 트렌치·그리스트랩 설치 → 그리스트랩에서 메인 하수배관까지 45도 부속으로 구배 → 무기질방수 후 도막방수 → 타일 마감</dd>
           <dt>공개일</dt><dd>2026-05-26 (블로그)</dd>
         </dl>
+        <h4 class="steps-title">시공 과정</h4>
+        <ol class="steps">
+          <li><strong>현장 확인·구획 정리</strong>약 10평 공간에 싱크대·식기세척기 등 기물을 효율적으로 배치하고, 주방 동선에 맞춰 배관 위치를 정했습니다.</li>
+          <li><strong>메인 수도·하수 배관 연장</strong>메인 수도·하수배관을 연장하고 싱크대·식기세척기 등 기물 위치에 맞춰 상하수도 배관을 설치했습니다.</li>
+          <li><strong>트렌치·그리스트랩 설치</strong>기름기를 걸러 막힘을 막는 그리스트랩과 트렌치를 설치하고, 그리스트랩에서 메인 하수배관으로 나가는 관로는 45도 부속으로 연결해 배수가 원활하도록 했습니다.</li>
+          <li><strong>무기질방수</strong>방수제가 빈틈없이 도포되도록 여러 번 확인하고 충분한 건조·양생 시간을 가졌습니다.</li>
+          <li><strong>도막방수</strong>무기질방수 양생 후 신축성 있는 도막방수를 시공했습니다.</li>
+          <li><strong>타일 마감</strong>주방 동선과 기물 배치에 맞춰 타일을 시공하고 트렌치·그리스트랩 주변을 마감했습니다.</li>
+        </ol>
         <p class="src">원문: <a href="https://blog.naver.com/chaco21/224296642907" target="_blank" rel="noopener">구로구 수도 및 하수배관공사 식당 습식주방 트렌치 그리스트랩 설치와 빈틈없는 무기질방수 마감</a></p>
       </div>
     </article>
@@ -487,7 +506,8 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       "sameAs": [
         "https://blog.naver.com/chaco21",
         "https://www.instagram.com/mariosaniplumbing",
-        "https://m.place.naver.com/place/1166531210/home"
+        "https://m.place.naver.com/place/1166531210/home",
+        "https://soomgo.com/profile/users/18261698"
       ],
       "image": "https://marisulbi11-ops.github.io/mario-landing/mario-ai-page-assets/case1_02_greasetrap_pipes.jpg"
     },

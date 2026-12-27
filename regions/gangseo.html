@@ -102,6 +102,14 @@ td a{word-break:break-all}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery figcaption{font-size:12.5px;color:var(--muted);padding:6px 8px;line-height:1.4}
 .case .src{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.case .steps-title{margin:20px 0 0;font-size:17px;color:var(--navy);line-height:1.4}
+.case .steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:step;display:grid;gap:8px}
+.case .steps li{counter-increment:step;position:relative;background:#f6f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 46px;font-size:15.5px;line-height:1.65}
+.case .steps li::before{content:counter(step);position:absolute;left:12px;top:11px;width:24px;height:24px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:13px;line-height:24px;text-align:center}
+.case .steps li strong{display:block;color:var(--navy);font-size:15.5px}
+.case .check-list{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.7}
+.case .check-list li{margin:3px 0}
+.case .check-list strong{color:var(--navy)}
 .case-list-title{margin:30px 0 0;font-size:19px;color:var(--navy)}
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
@@ -265,14 +273,31 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       <p>공식 블로그에 공개된 실제 시공 기록입니다. 고객 상호·간판·얼굴 등이 식별되는 정보는 게재하지 않았습니다.</p>
     </div>
     <article class="case">
+      <div class="gallery" aria-label="강서구 화곡동 삼겹살집 습식주방 시공 사진">
+        <figure><img src="../assets/cases/gangseo-hwagok-main-pipe-extension.jpg" alt="강서구 화곡동 삼겹살집 습식주방 — 벽체 하단을 따라 연장한 메인 급배수 배관" loading="lazy" width="800" height="600"><figcaption>메인 급배수 연장 배관</figcaption></figure>
+        <figure><img src="../assets/cases/gangseo-hwagok-trench-fixture-piping.jpg" alt="화곡동 습식주방 바닥 트렌치와 싱크대·식기세척기 위치 배수 배관" loading="lazy" width="800" height="600"><figcaption>트렌치·집기 배수 배관</figcaption></figure>
+        <figure><img src="../assets/cases/gangseo-hwagok-mineral-waterproof.jpg" alt="화곡동 습식주방 무기질방수 시공 후 양생 완료" loading="lazy" width="800" height="600"><figcaption>무기질방수 양생 완료</figcaption></figure>
+        <figure><img src="../assets/cases/gangseo-hwagok-coating-waterproof.jpg" alt="화곡동 습식주방 검은 도막방수재 도포 — 도막방수 시공" loading="lazy" width="800" height="600"><figcaption>도막방수 시공</figcaption></figure>
+        <figure><img src="../assets/cases/gangseo-hwagok-coating-waterproof-cured.jpg" alt="화곡동 습식주방 도막방수 양생 완료 — 바닥과 조적 벽면까지 올린 방수층" loading="lazy" width="800" height="600"><figcaption>도막방수 양생 완료</figcaption></figure>
+        <figure><img src="../assets/cases/gangseo-hwagok-mortar-slope-screed.jpg" alt="화곡동 습식주방 트렌치 방향으로 물구배를 잡은 모래·레미탈 시다지 미장" loading="lazy" width="800" height="600"><figcaption>물구배 시다지 미장</figcaption></figure>
+      </div>
       <div class="case-body">
         <div class="case-meta"><span class="tag">서울 강서구</span><span class="tag">식당 습식주방</span><span class="tag">방수 미장</span></div>
         <h3>강서구 화곡동 삼겹살집 습식주방·방수 미장 공사</h3>
         <dl class="facts">
           <dt>현장</dt><dd>서울 강서구 화곡동, 상가 삼겹살집 습식주방</dd>
-          <dt>공사 범위</dt><dd>상가 식당 메인 급배수 연장 → 트렌치·집기 라인 배관 → 조적 → 무기질방수+도막방수 2중 방수 → 모래·레미탈 시다지 물구배 미장</dd>
+          <dt>공사 범위</dt><dd>상가 식당 메인 급배수 연장 → 트렌치·집기 라인 배관 → 조적(벽돌) → 무기질방수+도막방수 2중 방수(조적 벽면까지) → 모래·레미탈 시다지 물구배 미장</dd>
           <dt>공개일</dt><dd>2026-08-20 (블로그)</dd>
         </dl>
+        <h4 class="steps-title">시공 과정</h4>
+        <ol class="steps">
+          <li><strong>메인 급배수 연장</strong>급·배수관이 없던 습식주방 자리까지 메인배관을 연장해 도면상의 위치로 끌어왔습니다.</li>
+          <li><strong>트렌치·집기 배관 신설</strong>철거 후 드러난 바닥에 트렌치 위치와 싱크대·식기세척기 등 집기 자리를 계산해 하수관과 냉온수 배관을 넉넉한 규격으로 신설하고, 물이 고이지 않도록 물매(경사)를 잡아 이음부마다 본드와 부속으로 체결했습니다.</li>
+          <li><strong>조적(벽돌) 시공</strong>배관 자리가 확정된 뒤 벽돌로 조적해 방수할 벽체를 세웠습니다.</li>
+          <li><strong>무기질방수</strong>바닥면을 고르게 잡고 무기질방수재를 시공해 양생했습니다.</li>
+          <li><strong>도막방수 2차 방수</strong>무기질방수 양생 후 도막방수를 시공했습니다. 물이 벽을 타고 넘지 않도록 바닥뿐 아니라 조적 벽면까지 올려 발랐습니다.</li>
+          <li><strong>시다지 물구배 미장</strong>방수층이 날카로운 도구에 찍히지 않도록 주의하며 모래·미장용 레미탈을 채우고, 수평대와 레이저 레벨기로 트렌치 방향 물구배를 잡아 타일 바탕을 평활하게 마감했습니다.</li>
+        </ol>
         <p class="src">원문: <a href="https://blog.naver.com/chaco21/224383143868" target="_blank" rel="noopener">화곡동 삼겹살집 습식주방·방수 미장 공사 블로그 원문</a></p>
       </div>
     </article>
@@ -482,7 +507,8 @@ footer .updated{margin:10px 0 0;color:#93a6bd;font-size:13px}
       "sameAs": [
         "https://blog.naver.com/chaco21",
         "https://www.instagram.com/mariosaniplumbing",
-        "https://m.place.naver.com/place/1166531210/home"
+        "https://m.place.naver.com/place/1166531210/home",
+        "https://soomgo.com/profile/users/18261698"
       ]
     },
     {
